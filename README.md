@@ -8,7 +8,7 @@ Absensi karyawan shift dengan selfie dan lokasi, deteksi titip absen dan fake GP
 
 ![Tepat: HP karyawan, mesin validasi, dan WhatsApp owner](public/og.png)
 
-> Concept project oleh [ADFA STONES](https://adfa-stones.vercel.app). Roti Lintang (bakery & kopi, Yogyakarta) adalah bisnis fiktif. Semua karyawan, selfie, lokasi, dan angka gaji adalah simulasi. Tidak ada kamera atau GPS sungguhan yang dipakai.
+> Concept project oleh [ADFA STONES](https://adfastones.com). Roti Lintang (bakery & kopi, Yogyakarta) adalah bisnis fiktif. Semua karyawan, selfie, lokasi, dan angka gaji adalah simulasi. Tidak ada kamera atau GPS sungguhan yang dipakai.
 
 ## 🇬🇧 In English
 
