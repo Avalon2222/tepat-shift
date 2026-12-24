@@ -3337,6 +3337,19 @@ th.r-name small {
   }
 }
 
+@media (max-width: 359px) {
+  .tabs {
+    gap: 2px;
+  }
+  .tabs button {
+    gap: 5px;
+    padding: 8px 4px;
+  }
+  .tabs button span {
+    font-size: 12px;
+  }
+}
+
 @media (pointer: coarse) {
   input,
   select,
