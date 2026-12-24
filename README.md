@@ -4,7 +4,7 @@
 
 Absensi karyawan shift dengan selfie dan lokasi, deteksi titip absen dan fake GPS, lembur sesuai PP 35/2021, BPJS, PPh 21 (TER), dan slip gaji yang terkirim sendiri ke WhatsApp. Dibuat untuk bisnis yang hidup dari shift: kafe, resto, bakery, klinik, retail, gudang.
 
-**Live demo:** https://tepat-shift.vercel.app &nbsp;·&nbsp; `?lang=en` untuk bahasa Inggris
+**Live demo:** https://tepat.adfastones.com &nbsp;·&nbsp; `?lang=en` untuk bahasa Inggris
 
 ![Tepat: HP karyawan, mesin validasi, dan WhatsApp owner](public/og.png)
 
