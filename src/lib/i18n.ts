@@ -6,7 +6,7 @@ import type { Plan } from "./schedule";
 
 export type { Lang } from "./i18n-types";
 
-export const AGENCY_URL = "https://adfa-stones.vercel.app/?ref=tepat-shift";
+export const AGENCY_URL = "https://adfastones.com/?ref=tepat-shift";
 export const REPO_URL = "https://github.com/Avalon2222/tepat-shift";
 
 export type Tab = "demo" | "today" | "schedule" | "payroll";
