@@ -57,4 +57,4 @@ Untuk klien sungguhan, bagian simulasi diganti dengan: kamera HP + face matching
 
 ## Lisensi
 
-MIT
+Hak cipta dilindungi, bukan open source. Lihat [LICENSE](LICENSE).
